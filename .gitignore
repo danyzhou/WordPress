@@ -1,0 +1,7 @@
+node_modules/
+dist/
+wp-config.php
+wp-content/database/
+wp-content/debug.log
+.prisma-composer/
+.alchemy/

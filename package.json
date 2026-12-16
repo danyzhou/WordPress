@@ -1,0 +1,38 @@
+{
+  "name": "wordpress",
+  "version": "7.3.0-alpha",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "rm -rf dist && mkdir dist && cp -a index.php license.txt readme.html wp-*.php wp-admin wp-includes wp-content server.mjs service.mjs sqlite-integration-plugin.zip dist/ && rm -rf dist/wp-content/database dist/wp-content/debug.log",
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "@php-wasm/node": "^3.1.71",
+    "@prisma/composer": "0.41.3",
+    "@prisma/composer-prisma-cloud": "0.41.3",
+    "@prisma/orm-family-sql": "8.0.0-rc.28",
+    "@prisma/orm-framework": "8.0.0-rc.28",
+    "@prisma/orm-postgres": "8.0.0-rc.28",
+    "@prisma/orm-target-postgres": "8.0.0-rc.28",
+    "@prisma/orm-toolchain": "8.0.0-rc.28",
+    "@wp-playground/wordpress": "3.1.71",
+    "arktype": "^2.2.3",
+    "effect": "4.1.4",
+    "pg": "^8.22.0",
+    "temporal-polyfill": "^1.0.8"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.20.0",
+    "@wp-playground/cli": "^3.1.71",
+    "@wp-playground/wordpress": "^3.1.71",
+    "@wp-playground/wordpress-builds": "^0.9.19",
+    "prisma": "8.0.0-rc.41"
+  },
+  "overrides": {
+    "@effect/platform-bun": "4.1.4",
+    "@effect/platform-node": "4.1.4",
+    "@effect/platform-node-shared": "4.1.4",
+    "effect": "4.1.4"
+  }
+}
